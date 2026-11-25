@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html class="dark" lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+  <title>Raja Ramadhan — Full-Stack Web &amp; Mobile Developer</title>
+
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@500;600&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#38bdf8",
+            "surface": "#070d18",
+            "on-surface": "#f8fafc",
+            "outline": "#334155",
+            "outline-variant": "#1e293b"
+          },
+          fontFamily: {
+            "body-md": ["Inter", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+            "label-sm": ["JetBrains Mono", "monospace"],
+            "label-md": ["JetBrains Mono", "monospace"]
+          }
+        }
+      }
+    };
+  </script>
+  <link href="style.css" rel="stylesheet" />
+</head>
+<body class="bg-[#070d18] font-body-md text-slate-100 selection:bg-sky-500 selection:text-white">
+  <header class="fixed top-0 left-0 right-0 z-50 bg-[#070d18]/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-5xl mx-auto h-16 px-4 md:px-6 flex items-center justify-between gap-3">
+      <a class="flex flex-col" href="#profil">
+        <span class="font-headline-sm text-lg font-bold text-white tracking-tight leading-none">Raja Ramadhan</span>
+        <span class="font-label-sm text-[11px] text-sky-400 uppercase tracking-wider font-semibold mt-1" id="header-active-section">Profil &amp; Karya</span>
+      </a>
+
+      <nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-6 font-label-md text-xs text-slate-300">
+        <a class="desktop-nav-link text-sky-400 font-semibold hover:text-sky-300 transition-colors" data-target="profil" href="#profil">Profil</a>
+        <a class="desktop-nav-link hover:text-sky-400 transition-colors" data-target="front-end-stack" href="#front-end-stack">Front-End Web &amp; Mobile</a>
+        <a class="desktop-nav-link hover:text-sky-400 transition-colors" data-target="karya" href="#karya">Karya</a>
+        <a class="desktop-nav-link hover:text-sky-400 transition-colors" data-target="kontak" href="#kontak">Kontak</a>
+      </nav>
+
+      <a class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-sky-950/80 border border-sky-500/30 text-sky-300 hover:bg-sky-900/60 transition-colors" href="#kontak">
+        <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+        <span class="font-label-sm text-[11px] uppercase tracking-wide font-semibold">Full-Stack Web &amp; Mobile</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="w-full pt-20 pb-24 md:pb-16 bg-[#070d18]">
+    <div class="max-w-5xl mx-auto flex flex-col gap-12 px-4 md:px-6">
+      <!-- Bagian 1: Nama, Foto & Role -->
+      <section class="section-anchor pt-2" id="profil">
+        <div class="p-6 md:p-8 rounded-2xl bg-[#111e38]/90 border border-slate-700/80 shadow-xl flex flex-col sm:flex-row items-center sm:items-start gap-6">
+          <div class="relative w-40 h-40 md:w-48 md:h-48 rounded-2xl bg-[#0b1526] border border-sky-500/40 overflow-hidden shrink-0 flex items-center justify-center">
+            <img alt="Foto profil Raja Ramadhan" class="w-full h-full object-cover" id="profile-photo" src="assets/foto-raja.jpg" />
+            <span class="material-symbols-outlined text-sky-400 text-[52px] hidden" id="profile-photo-fallback">account_circle</span>
+          </div>
+
+          <div class="flex flex-col gap-2.5 text-center sm:text-left flex-1">
+            <span class="font-label-sm text-xs uppercase tracking-wider text-sky-400 font-semibold">
+              Full-Stack Web &amp; Mobile Developer
+            </span>
+            <h1 class="font-headline-xl text-3xl sm:text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
+              Raja Ramadhan
+            </h1>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Fresh graduate S1 Informatika Universitas Bina Sarana Informatika IPK 2,70 dengan minat di bidang Full-Stack Web & Mobile Development (PHP, Laravel, Flutter, Dart, MySQL, Supabase). Berpengalaman mengembangkan portal web publik pulo1000 (antarmuka responsif Figma, routing PHP, dan integrasi Google Looker Studio) saat magang, serta membangun aplikasi Dapur Kita dan aplikasi klasifikasi gambar berbasis MobileNetV2.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bagian 2: Penguasaan Front-End Web & Mobile -->
+      <section class="section-anchor flex flex-col gap-5" id="front-end-stack">
+        <div class="flex flex-col gap-1">
+          <span class="font-label-sm text-xs uppercase tracking-wider text-sky-400 font-semibold">PENGUASAAN TEKNIS</span>
+          <h2 class="font-headline-lg text-2xl sm:text-3xl font-bold text-white">Front-End Web &amp; Mobile</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="p-6 rounded-xl bg-[#111e38]/85 border border-slate-700/80 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-sky-400">
+              <span class="material-symbols-outlined text-[24px]">web</span>
+              <h3 class="font-headline-sm text-lg font-semibold text-white">Front-End Web Responsif</h3>
+            </div>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Penerjemahan desain UI/UX Figma ke komponen front-end responsif menggunakan HTML, CSS, dan PHP, lengkap dengan custom routing PHP, tata letak modular, pemuatan aset dinamis, serta integrasi dasbor Google Looker Studio.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">HTML &amp; CSS</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">PHP Routing</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">Figma</span>
+              <span class="px-3 py-1 rounded-full bg-sky-950 border border-sky-500/40 font-label-sm text-xs text-sky-300">Google Looker Studio</span>
+            </div>
+          </div>
+
+          <div class="p-6 rounded-xl bg-[#111e38]/85 border border-slate-700/80 flex flex-col gap-3">
+            <div class="flex items-center gap-2 text-sky-400">
+              <span class="material-symbols-outlined text-[24px]">smartphone</span>
+              <h3 class="font-headline-sm text-lg font-semibold text-white">Aplikasi Mobile &amp; Full-Stack</h3>
+            </div>
+            <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+              Pengembangan aplikasi mobile lintas platform dengan Flutter dan Dart, dipadukan dengan backend PHP/Laravel, basis data MySQL dan Supabase, serta integrasi model klasifikasi gambar MobileNetV2.
+            </p>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-3 py-1 rounded-full bg-sky-950 border border-sky-500/40 font-label-sm text-xs text-sky-300">Flutter</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">Dart</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">Laravel</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">MySQL &amp; Supabase</span>
+              <span class="px-3 py-1 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-200">MobileNetV2</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bagian 3: Karya yang Pernah Dibuat -->
+      <section class="section-anchor flex flex-col gap-5" id="karya">
+        <div class="flex flex-col gap-1">
+          <span class="font-label-sm text-xs uppercase tracking-wider text-sky-400 font-semibold">KARYA YANG PERNAH DIBUAT</span>
+          <h2 class="font-headline-lg text-2xl sm:text-3xl font-bold text-white">Proyek Web &amp; Mobile</h2>
+          <p class="text-sm sm:text-base text-slate-300">
+            Seluruh karya tampil berurutan ke bawah saat di-scroll dengan kursor.
+          </p>
+        </div>
+
+        <!-- Sorotan Utama: Web pulo1000 dengan Tangkapan Layar -->
+        <article class="rounded-2xl bg-[#111e38]/90 border border-sky-500/35 p-6 flex flex-col gap-5 shadow-lg">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+            <div>
+              <span class="px-2.5 py-1 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300 font-semibold">
+                Portal Web • Kabupaten Administrasi Kepulauan Seribu
+              </span>
+              <h3 class="font-headline-sm text-xl sm:text-2xl font-bold text-white mt-2">Web pulo1000</h3>
+            </div>
+            <span class="font-label-sm text-xs text-slate-400">Aug–Nov 2026</span>
+          </div>
+
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Pengembangan tampilan antarmuka web responsif dari desain Figma ke HTML, CSS, dan PHP, mencakup bagian hero &amp; pencarian berita populer serta grid Layanan Publik untuk Kabupaten Administrasi Kepulauan Seribu.
+          </p>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <figure class="rounded-xl overflow-hidden bg-[#0b1526] border border-slate-700/80 flex flex-col">
+              <img alt="Tampilan hero dan pencarian berita pada portal web pulo1000 Kepulauan Seribu" class="w-full aspect-[16/9] object-cover" src="assets/pulo1000-hero.jpg" />
+              <figcaption class="px-3.5 py-2.5 text-xs text-slate-300 border-t border-slate-800">
+                Hero, navigasi utama, kotak pencarian berita, dan pencarian populer
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-xl overflow-hidden bg-[#0b1526] border border-slate-700/80 flex flex-col">
+              <img alt="Tampilan grid kategori Layanan Publik pada portal web pulo1000 Kepulauan Seribu" class="w-full aspect-[16/9] object-cover" src="assets/pulo1000-layanan.png" />
+              <figcaption class="px-3.5 py-2.5 text-xs text-slate-300 border-t border-slate-800">
+                Grid kategori Layanan Publik untuk informasi dan layanan warga
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="flex flex-wrap gap-1.5">
+            <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">HTML &amp; CSS</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">PHP Routing</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">Figma</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300">Looker Studio</span>
+          </div>
+        </article>
+
+        <!-- Karya Lainnya -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <article class="rounded-xl bg-[#111e38]/85 border border-slate-700/80 p-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="px-2.5 py-1 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300 font-semibold w-fit">
+                Mobile • AI
+              </span>
+              <h3 class="font-headline-sm text-lg font-bold text-white">Klasifikasi Gambar MobileNetV2</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Aplikasi mobile berbasis Flutter dan Dart yang terhubung dengan model klasifikasi gambar MobileNetV2 untuk pengenalan citra interaktif.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300">MobileNetV2</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">Flutter</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">Dart</span>
+            </div>
+          </article>
+
+          <article class="rounded-xl bg-[#111e38]/85 border border-slate-700/80 p-6 flex flex-col justify-between gap-4">
+            <div class="flex flex-col gap-2">
+              <span class="px-2.5 py-1 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300 font-semibold w-fit">
+                Mobile • Lintas Platform
+              </span>
+              <h3 class="font-headline-sm text-lg font-bold text-white">Aplikasi Wisata &amp; Pemesanan</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Aplikasi mobile lintas platform dengan tampilan detail destinasi, alur pemesanan, serta verifikasi status pembayaran menggunakan Flutter dan Dart.
+              </p>
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="px-2.5 py-0.5 rounded-full bg-sky-950 border border-sky-500/30 font-label-sm text-xs text-sky-300">Flutter</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">Dart</span>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#0b1526] border border-slate-700 font-label-sm text-xs text-slate-300">Supabase</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Bagian 4: Kartu Kolaborasi & Kontak (Surel -> Gmail, GitHub & LinkedIn, + No. Telepon) -->
+      <section class="section-anchor flex justify-center" id="kontak">
+        <div class="w-full max-w-md rounded-2xl bg-gradient-to-b from-[#0d1d35] to-[#081222] border border-sky-500/25 shadow-[0_0_40px_rgba(2,132,199,0.14)] px-6 py-8 flex flex-col items-center text-center gap-5">
+          <!-- Ikon Roket -->
+          <div class="w-14 h-14 rounded-full bg-sky-500/10 border border-sky-400/30 flex items-center justify-center shadow-[0_0_20px_rgba(56,189,248,0.2)]">
+            <span class="material-symbols-outlined text-sky-400 text-[28px]">rocket_launch</span>
+          </div>
+
+          <div class="flex flex-col gap-2.5">
+            <h2 class="font-headline-lg text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+              Mari Wujudkan<br />Kolaborasi Bermakna
+            </h2>
+            <p class="text-sm text-slate-300/90 leading-relaxed max-w-xs mx-auto">
+              Terbuka untuk peluang program magang, posisi pengembang web dan aplikasi mobile junior, maupun proyek kolaborasi freelance.
+            </p>
+          </div>
+
+          <!-- Tombol Utama Kirim Surel -> Langsung ke Compose Gmail -->
+          <a
+            class="w-full py-3.5 px-5 rounded-xl bg-sky-400 hover:bg-sky-300 text-[#051120] font-semibold text-sm flex items-center justify-center gap-2 shadow-[0_6px_24px_rgba(56,189,248,0.3)] transition-colors"
+            href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=r.rajramadhan@gmail.com&amp;su=Kolaborasi%20bersama%20Raja%20Ramadhan"
+            rel="noopener noreferrer"
+            target="_blank"
+          >
+            <span class="material-symbols-outlined text-[19px]">mail</span>
+            <span>Kirim Surel ke Raja (Gmail)</span>
+          </a>
+
+          <!-- Baris GitHub & LinkedIn -->
+          <div class="grid grid-cols-2 gap-3 w-full">
+            <a
+              class="py-3 px-4 rounded-xl bg-[#0e1b30] hover:bg-[#152744] border border-slate-700/80 text-white text-sm font-medium flex items-center justify-center gap-2 transition-colors"
+              href="https://github.com"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="material-symbols-outlined text-[18px] text-sky-400">code</span>
+              <span>GitHub</span>
+            </a>
+            <a
+              class="py-3 px-4 rounded-xl bg-[#0e1b30] hover:bg-[#152744] border border-slate-700/80 text-white text-sm font-medium flex items-center justify-center gap-2 transition-colors"
+              href="https://linkedin.com"
+              rel="noopener noreferrer"
+              target="_blank"
+            >
+              <span class="material-symbols-outlined text-[18px] text-sky-400">share</span>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+
+          <!-- Bagian No. Telepon -->
+          <a
+            class="w-full py-3 px-4 rounded-xl bg-[#0e1b30] hover:bg-[#152744] border border-slate-700/80 text-white text-sm font-medium flex items-center justify-center gap-2 transition-colors"
+            href="tel:085173179637"
+          >
+            <span class="material-symbols-outlined text-[18px] text-sky-400">call</span>
+            <span>No. Telepon: 085173179637</span>
+          </a>
+
+          <!-- Tombol Unduh Resume (PDF) -->
+          <a
+            class="w-full py-3 px-4 rounded-xl bg-[#0e1b30] hover:bg-[#152744] border border-slate-700/80 text-white text-sm font-medium flex items-center justify-center gap-2 transition-colors"
+            download
+            href="assets/CV_Raja_Ramadhan.pdf"
+          >
+            <span class="material-symbols-outlined text-[18px] text-sky-400">download</span>
+            <span>Unduh Resume (PDF)</span>
+          </a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav aria-label="Navigasi Bawah" class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#070d18]/95 backdrop-blur-md border-t border-slate-800">
+    <div class="flex justify-around items-center h-16 px-2">
+      <a class="bottom-nav-link flex flex-col items-center justify-center gap-0.5 min-w-[64px] min-h-[44px] text-sky-400 font-semibold" data-target="profil" href="#profil">
+        <span class="material-symbols-outlined text-[22px]">badge</span>
+        <span class="font-label-sm text-[11px]">Profil</span>
+      </a>
+      <a class="bottom-nav-link flex flex-col items-center justify-center gap-0.5 min-w-[64px] min-h-[44px] text-slate-400 hover:text-sky-300" data-target="front-end-stack" href="#front-end-stack">
+        <span class="material-symbols-outlined text-[22px]">devices</span>
+        <span class="font-label-sm text-[11px]">Front-End</span>
+      </a>
+      <a class="bottom-nav-link flex flex-col items-center justify-center gap-0.5 min-w-[64px] min-h-[44px] text-slate-400 hover:text-sky-300" data-target="karya" href="#karya">
+        <span class="material-symbols-outlined text-[22px]">terminal</span>
+        <span class="font-label-sm text-[11px]">Karya</span>
+      </a>
+      <a class="bottom-nav-link flex flex-col items-center justify-center gap-0.5 min-w-[64px] min-h-[44px] text-slate-400 hover:text-sky-300" data-target="kontak" href="#kontak">
+        <span class="material-symbols-outlined text-[22px]">alternate_email</span>
+        <span class="font-label-sm text-[11px]">Kontak</span>
+      </a>
+    </div>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  overflow-y: auto;
+  height: auto;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  height: auto;
+  width: 100%;
+  overflow-x: hidden;
+  overflow-y: visible;
+  background-color: #070d18;
+  pointer-events: auto;
+}
+
+main,
+section,
+article,
+figure,
+header,
+nav {
+  pointer-events: auto;
+}
+
+.section-anchor {
+  scroll-margin-top: 5rem;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 10mm;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  html,
+  body {
+    background-color: #070d18 !important;
+  }
+
+  header {
+    position: static !important;
+  }
+
+  nav[aria-label="Navigasi Bawah"] {
+    display: none !important;
+  }
+
+  main {
+    padding-top: 1.5rem !important;
+    padding-bottom: 1rem !important;
+  }
+
+  section,
+  article,
+  figure {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}
