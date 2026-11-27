@@ -1,7 +1,7 @@
 (function () {
   const SECTION_LABELS = {
     profil: "Profil & Karya",
-    "front-end-stack": "Front-End Web & Mobile",
+    "front-end-stack": "Web & Mobile",
     karya: "Karya",
     kontak: "Kontak"
   };
@@ -20,6 +20,30 @@
     if (img.complete && img.naturalWidth === 0) {
       showFallback();
     }
+  }
+
+  function setupWaTemplateCopy() {
+    const btn = document.getElementById("copy-wa-template");
+    const textEl = document.getElementById("wa-template-text");
+    if (!btn || !textEl) return;
+
+    btn.addEventListener("click", async () => {
+      const text = textEl.textContent.trim();
+      try {
+        await navigator.clipboard.writeText(text);
+        const original = btn.textContent;
+        btn.textContent = "Tersalin";
+        setTimeout(() => {
+          btn.textContent = original;
+        }, 1800);
+      } catch (_) {
+        const range = document.createRange();
+        range.selectNodeContents(textEl);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+      }
+    });
   }
 
   function syncNavWithScroll(sectionId) {
@@ -49,6 +73,7 @@
 
   document.addEventListener("DOMContentLoaded", () => {
     setupProfilePhotoFallback();
+    setupWaTemplateCopy();
 
     const sections = document.querySelectorAll(".section-anchor");
     if ("IntersectionObserver" in window && sections.length > 0) {
